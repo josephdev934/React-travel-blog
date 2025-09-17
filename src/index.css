@@ -11,3 +11,287 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.Header {
+  background-color: #5c320b;
+  min-height: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+.Nav {
+  background-color: #f4a261;
+  min-height: 8vh;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+.Nav input {
+  margin:12px;
+  padding: 15px;  
+  font-size: 16px;
+  border: none;
+  justify-content: center;
+  border-radius: 4px;
+  width: 400px;
+}
+.Nav input:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(81, 203,
+  238, 1);  
+  border: 1px solid rgba(81, 203, 238, 1);
+}
+.nav-Links {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  display:flex;
+  flex-direction: row;
+  justify-content: right;
+}
+.Nav a {
+  text-decoration:none;
+  color: white;
+  margin: 0 10px;
+}
+.Nav a:hover {
+  text-decoration: underline;
+}
+.Home {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: #ede3ca;
+  
+}
+.Feed {
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+}
+.Feed img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.Feed h2 {
+  margin-top: 10px;
+  font-size: 24px;
+  color: #333;
+}
+.Feed p {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.5; 
+  margin-top: 10px;
+}
+.Feed a {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #1e90ff;
+}
+.Feed a:hover {
+  text-decoration: underline;
+}
+.PostForm {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 20px auto;
+}
+.PostForm h2 {
+  margin-bottom: 20px;
+  font-size: 24px;      
+  color: #333;
+}
+.PostForm label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;    
+  color: #555;
+} 
+.PostForm input, .PostForm textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+.PostForm input:focus, .PostForm textarea:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(81, 203,
+  238, 1);
+  border: 1px solid rgba(81, 203, 238, 1);      
+}
+.PostForm button {
+  background-color: #5c320b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;   
+  font-size: 16px;
+  cursor: pointer;  
+}
+.PostForm button:hover {
+  background-color: #7a450e;
+}
+.About {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: #ede3ca;
+}
+.About h2 {   
+  font-size: 24px;      
+  color: #333;
+}
+.About p {
+  font-size: 16px;  
+  color: #666;  
+  line-height: 1.5;
+  margin-top: 10px;
+}
+.About a {
+  color: #1e90ff;
+}
+.About a:hover {    
+  text-decoration: underline;
+}
+.PostPage {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: #ede3ca;
+  max-width: 800px;
+  margin: 20px auto;
+}
+.PostPage h1 {
+  font-size: 32px;    
+  color: #333;
+}
+.PostPage img {   
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 20px;
+}   
+.PostPage p {
+  font-size: 16px;  
+  color: #666;  
+  line-height: 1.5;
+  margin-top: 20px;
+} 
+.PostPage button {
+  background-color: #e51515;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;   
+  font-size: 16px;
+  cursor: pointer;  
+  margin-top: 20px;
+}
+.Edit {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: #ede3ca;
+  max-width: 600px;
+  margin: 20px auto;
+}
+.Edit h2 {    
+  font-size: 24px;      
+  color: #333;
+}   
+.Edit label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;    
+  color: #555;
+}
+.Edit input, .Edit textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+.Edit input:focus, .Edit textarea:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(81, 203,
+  238, 1);
+  border: 1px solid rgba(81, 203, 238, 1);      
+}
+.Edit button {
+  background-color: #5c320b;    
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;   
+  font-size: 16px;
+  cursor: pointer;  
+}
+.Edit button:hover {
+  background-color: #7a450e;
+} 
+.Missing {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: #ede3ca;
+  text-align: center;
+}
+.Footer {
+  background-color: #5c320b;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  font-size: 14px;
+}
+
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .Nav input {
+    width: 100%;
+    margin: 10px 0;
+  }
+  .Feed, .PostForm {
+    margin: 10px;
+    padding: 15px;
+  } 
+  .Feed h2 {
+    font-size: 20px;
+  }
+  .PostForm h2 {    
+    font-size: 20px;      
+  }   
+  .PostForm input, .PostForm textarea {
+    font-size: 14px;
+  }
+  .PostForm button {
+    font-size: 14px;
+    padding: 8px 16px;      
+  }       
+  .About h2 {    
+    font-size: 20px;      
+  }
+  .About p {
+    font-size: 14px;
+  }
+  .PostPage h1 {
+    font-size: 24px;      
+  }
+  .PostPage p {
+    font-size: 14px;  
+  }
+}
+
